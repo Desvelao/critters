@@ -3,6 +3,22 @@
 Native Android app (Kotlin, Jetpack Compose, Material 3). Everything builds inside Docker; nothing but Docker
 (and `make`) is needed on the host.
 
+## Screenshots
+
+### Classic
+
+| Home | Mini-games | Shop |
+| --- | --- | --- |
+| <img src="docs/screenshots/classic-home.png" width="240" alt="Classic: Child critter in its decorated room, with meters and care buttons"> | <img src="docs/screenshots/classic-games.png" width="240" alt="Classic: List of mini-games, each with a Play button"> | <img src="docs/screenshots/classic-shop.png" width="240" alt="Classic: Shop with coins, wallpapers and decorations"> |
+
+### Life
+
+| Home | Routines | Journal |
+| --- | --- | --- |
+| <img src="docs/screenshots/life-home.png" width="240" alt="Life: Child critter with meters, today's habits and actions"> | <img src="docs/screenshots/life-routines.png" width="240" alt="Life: Daily routines with Done and History buttons"> | <img src="docs/screenshots/life-journal.png" width="240" alt="Life: Weekly mood calendar, gratitude jar and past check-ins"> |
+
+More in [docs/screenshots.md](docs/screenshots.md).
+
 ## Commands
 
 ```bash
@@ -25,7 +41,7 @@ tracked `app.properties`, then the default in `app/build.gradle.kts`.
 | Parameter | `app.properties` |
 |---|---|
 | `APP_NAME` | `Critters` |
-| `APP_ID` | `app.example.critters` |
+| `APP_ID` | `io.github.desvelao.critters` |
 | `APP_URL` | `https://example.com` |
 | `APP_VERSION_NAME` / `APP_VERSION_CODE` | not set (the release workflow sets them; defaults `0.1.0` / `1`) |
 

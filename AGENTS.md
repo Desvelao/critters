@@ -6,7 +6,6 @@ Guidance for AI coding agents working in this repository. `README.md` is for hum
 
 A native Android virtual-pet app (Kotlin, Jetpack Compose, Material 3) built as two product flavors from one
 codebase: **Classic** (buttons, mini-games, strict care) and **Life** (a pet that reflects real habits, never dies).
-`PLAN.md` holds the product plan and phases.
 
 ## Hard constraints (do not break)
 

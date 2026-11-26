@@ -2,6 +2,7 @@ package app.critters.journal
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -9,6 +10,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -22,6 +24,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -31,6 +34,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.critters.sim.Mood
 import app.critters.ui.BigButton
+import app.critters.ui.ChoiceChip
 import app.critters.ui.KawaiiCard
 import app.critters.ui.LocalPalette
 import java.time.format.DateTimeFormatter
@@ -111,7 +115,7 @@ fun JournalScreen(modifier: Modifier = Modifier, viewModel: JournalViewModel = h
         item {
             KawaiiCard(Modifier.fillMaxWidth()) {
                 Text("🫙  " + stringResource(R.string.jar_title), style = MaterialTheme.typography.titleMedium)
-                Text(stringResource(R.string.jar_count, notes.size), style = MaterialTheme.typography.bodyMedium)
+                Text(pluralStringResource(R.plurals.jar_count, notes.size, notes.size), style = MaterialTheme.typography.bodyMedium)
                 pulled?.let {
                     Text("“$it”", Modifier.padding(top = 8.dp), style = MaterialTheme.typography.titleMedium)
                 }
@@ -154,15 +158,14 @@ fun MoodCheckInScreen(onDone: () -> Unit, modifier: Modifier = Modifier, viewMod
             return@Column
         }
         Text(stringResource(R.string.checkin_title), style = MaterialTheme.typography.titleLarge)
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        // Chips wrap onto more lines, so a label is never squeezed into a narrow column.
+        FlowRow(
+            Modifier.fillMaxWidth().selectableGroup(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
             Mood.entries.forEach { m ->
-                val selected = mood == m
-                val name = m.label()
-                BigButton(
-                    label = if (selected) name else m.emoji,
-                    modifier = Modifier.weight(1f).semantics { contentDescription = name },
-                    emoji = if (selected) m.emoji else null,
-                ) { mood = m }
+                ChoiceChip("${m.emoji}  ${m.label()}", mood == m) { mood = m }
             }
         }
         OutlinedTextField(

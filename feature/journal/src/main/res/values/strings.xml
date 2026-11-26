@@ -17,7 +17,10 @@
     <string name="journal_no_checkin">No check-in</string>
     <string name="journal_day_description">%1$s: %2$s</string>
     <string name="jar_title">Gratitude jar</string>
-    <string name="jar_count">%1$d notes in the jar</string>
+    <plurals name="jar_count">
+        <item quantity="one">%1$d note in the jar</item>
+        <item quantity="other">%1$d notes in the jar</item>
+    </plurals>
     <string name="jar_empty">Add a note when you check in and it will land in the jar.</string>
     <string name="jar_pull">Pull a note</string>
 </resources>

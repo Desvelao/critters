@@ -17,7 +17,11 @@
     <string name="journal_no_checkin">Sin registro</string>
     <string name="journal_day_description">%1$s: %2$s</string>
     <string name="jar_title">Frasco de gratitud</string>
-    <string name="jar_count">%1$d notas en el frasco</string>
+    <plurals name="jar_count">
+        <item quantity="one">%1$d nota en el frasco</item>
+        <item quantity="many">%1$d notas en el frasco</item>
+        <item quantity="other">%1$d notas en el frasco</item>
+    </plurals>
     <string name="jar_empty">Añade una nota al registrarte y caerá en el frasco.</string>
     <string name="jar_pull">Sacar una nota</string>
 </resources>

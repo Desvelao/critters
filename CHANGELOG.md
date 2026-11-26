@@ -20,12 +20,15 @@ workflow publishes the matching section as the GitHub Release notes.
 - Classic: three new mini-games: Bubble Pop, Feed Sort and Pet Simon.
 
 ### Changed
+- The app ids are now `io.github.desvelao.critters.classic` and `.life`, so this version installs as a new app. To keep your critter, export a backup from the old app and import it in the new one.
 - Life: water logs earn a reward only once every 30 minutes and mood check-ins once every 2 hours, so tapping repeatedly can no longer fake a balanced day. Extra taps are simply ignored; the journal still saves every mood.
 - Classic: shop prices are higher (40–100 coins), so decorating the room takes several rounds of mini-games per item.
 - Settings: hemisphere (and Classic difficulty and neglect mode) now use selectable chips instead of a switch or radio buttons.
 - Classic: removed the Left or Right mini-game.
 
 ### Fixed
+- Life: mood choices in the check-in now show their names and wrap onto more lines, so the selected one is no longer squeezed into one letter per line.
+- Life: the gratitude jar now says "1 note" instead of "1 notes".
 - Classic: Stack the Snacks now ends with a result and Play again / Back buttons.
 - Both editions: no more black flash when changing the language.
 - Memory game: cards now flip face up when tapped.
