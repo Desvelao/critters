@@ -1,0 +1,23 @@
+<resources>
+    <string name="mood_great">Great</string>
+    <string name="mood_good">Good</string>
+    <string name="mood_okay">Okay</string>
+    <string name="mood_low">Low</string>
+    <string name="mood_rough">Rough</string>
+    <string name="checkin_title">How are you feeling?</string>
+    <string name="checkin_note_label">Something you are grateful for (optional)</string>
+    <string name="checkin_save">Save check-in</string>
+    <string name="checkin_saved">Saved. Thank you for checking in.</string>
+    <string name="journal_title">Journal</string>
+    <string name="journal_week">This week</string>
+    <string name="journal_week_past">Past week</string>
+    <string name="journal_prev_week">Previous week</string>
+    <string name="journal_next_week">Next week</string>
+    <string name="journal_empty">No check-ins yet. Tap Mood on the home screen to add one.</string>
+    <string name="journal_no_checkin">No check-in</string>
+    <string name="journal_day_description">%1$s: %2$s</string>
+    <string name="jar_title">Gratitude jar</string>
+    <string name="jar_count">%1$d notes in the jar</string>
+    <string name="jar_empty">Add a note when you check in and it will land in the jar.</string>
+    <string name="jar_pull">Pull a note</string>
+</resources>

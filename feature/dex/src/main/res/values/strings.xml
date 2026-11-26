@@ -1,0 +1,16 @@
+<resources>
+    <string name="dex_title">Critter Dex</string>
+    <string name="dex_progress">%1$d of %2$d discovered</string>
+    <string name="dex_unknown">\?\?\?</string>
+    <string name="dex_unknown_description">An undiscovered critter</string>
+    <string name="visit_title">Pet visits</string>
+    <string name="visit_hint">Share your critter\'s code with a friend, or paste theirs to invite their critter over for a day. A visitor is added to your Dex.</string>
+    <string name="visit_my_code">Your critter\'s code</string>
+    <string name="visit_no_code">Your critter has to hatch before it can visit.</string>
+    <string name="visit_share">Share code</string>
+    <string name="visit_friend_code">A friend\'s code</string>
+    <string name="visit_invite">Invite to visit</string>
+    <string name="visit_new">%1$s is visiting, and is new in your Dex!</string>
+    <string name="visit_again">%1$s is visiting for the day.</string>
+    <string name="visit_invalid">That code does not look right. Check it and try again.</string>
+</resources>

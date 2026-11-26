@@ -1,0 +1,23 @@
+<resources>
+    <string name="mood_great">Genial</string>
+    <string name="mood_good">Bien</string>
+    <string name="mood_okay">Normal</string>
+    <string name="mood_low">Bajo</string>
+    <string name="mood_rough">Mal</string>
+    <string name="checkin_title">¿Cómo te sientes?</string>
+    <string name="checkin_note_label">Algo por lo que estés agradecido (opcional)</string>
+    <string name="checkin_save">Guardar registro</string>
+    <string name="checkin_saved">Guardado. Gracias por registrarte.</string>
+    <string name="journal_title">Diario</string>
+    <string name="journal_week">Esta semana</string>
+    <string name="journal_week_past">Semana anterior</string>
+    <string name="journal_prev_week">Semana anterior</string>
+    <string name="journal_next_week">Semana siguiente</string>
+    <string name="journal_empty">Aún no hay registros. Toca Ánimo en la pantalla de inicio para añadir uno.</string>
+    <string name="journal_no_checkin">Sin registro</string>
+    <string name="journal_day_description">%1$s: %2$s</string>
+    <string name="jar_title">Frasco de gratitud</string>
+    <string name="jar_count">%1$d notas en el frasco</string>
+    <string name="jar_empty">Añade una nota al registrarte y caerá en el frasco.</string>
+    <string name="jar_pull">Sacar una nota</string>
+</resources>

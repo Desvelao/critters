@@ -1,0 +1,14 @@
+<resources>
+    <string name="notify_channel_care">Care reminders</string>
+    <string name="notify_channel_bedtime">Bedtime</string>
+    <string name="notify_attention_text">Your critter would love a little attention.</string>
+    <string name="notify_bedtime_text">Your critter is yawning. Time to wind down?</string>
+    <string name="notify_channel_pomodoro">Focus timer</string>
+    <string name="notify_pomodoro_focus">Break over. Ready for the next round?</string>
+    <string name="notify_pomodoro_break">Focus round done. Time for a break!</string>
+    <string name="widget_description">See how your critter is doing at a glance.</string>
+    <string name="widget_gone">Open the app to start again.</string>
+    <string name="widget_egg">Hatching soon</string>
+    <string name="widget_unavailable">Open the app to see your critter.</string>
+    <string name="widget_stats_description">Fullness %1$d, happiness %2$d, energy %3$d, cleanliness %4$d</string>
+</resources>

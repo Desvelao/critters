@@ -1,0 +1,16 @@
+<resources>
+    <string name="dex_title">Critterdex</string>
+    <string name="dex_progress">%1$d de %2$d descubiertas</string>
+    <string name="dex_unknown">\?\?\?</string>
+    <string name="dex_unknown_description">Una criatura sin descubrir</string>
+    <string name="visit_title">Visitas de criaturas</string>
+    <string name="visit_hint">Comparte el código de tu criatura con un amigo, o pega el suyo para invitar a su criatura un día. Las visitas se añaden a tu Dex.</string>
+    <string name="visit_my_code">El código de tu criatura</string>
+    <string name="visit_no_code">Tu criatura tiene que eclosionar antes de poder visitar.</string>
+    <string name="visit_share">Compartir código</string>
+    <string name="visit_friend_code">El código de un amigo</string>
+    <string name="visit_invite">Invitar de visita</string>
+    <string name="visit_new">¡%1$s está de visita y es nueva en tu Dex!</string>
+    <string name="visit_again">%1$s está de visita por el día.</string>
+    <string name="visit_invalid">Ese código no parece correcto. Revísalo e inténtalo de nuevo.</string>
+</resources>

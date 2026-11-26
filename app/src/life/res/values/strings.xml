@@ -1,0 +1,19 @@
+<resources>
+    <string name="tab_journal">Journal</string>
+    <string name="tab_routines">Routines</string>
+    <string name="action_drink">Drink</string>
+    <string name="action_focus">Focus</string>
+    <string name="action_mood">Mood</string>
+    <string name="action_breathe">Breathe</string>
+    <string name="today_water">Water</string>
+    <string name="today_focus">Focus</string>
+    <string name="today_mood">Check-ins</string>
+    <string name="today_focus_value">%1$d min</string>
+    <string name="steps_title">Step counter</string>
+    <string name="steps_hint">Count your steps so your critter can go on walks with you. Steps are read from the phone\'s step sensor when you open the app, and never leave the device.</string>
+    <string name="bridge_title">Let other apps send events</string>
+    <string name="bridge_hint">Allow other apps on this phone (a habit tracker, for example) to tell your critter about water, focus, mood, breathing, steps or routines. Broadcast action: %1$s</string>
+    <string name="onboarding_how_1">💧 Your critter reflects your real habits: drink water, focus, breathe and check in on your mood.</string>
+    <string name="onboarding_how_2">🌙 Wind down with the bedtime ritual and keep a little journal.</string>
+    <string name="onboarding_how_3">🤍 It never dies or gets upset. It just grows with you. Everything stays on your phone.</string>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="home_settings">Ajustes</string>
+    <string name="home_day">Día %1$d</string>
+    <string name="home_stat_fullness">Saciedad</string>
+    <string name="home_stat_happiness">Alegría</string>
+    <string name="home_stat_energy">Energía</string>
+    <string name="home_stat_hygiene">Limpieza</string>
+    <string name="home_stat_health">Salud</string>
+    <string name="home_sleeping">Durmiendo</string>
+    <string name="home_sick">No se siente bien</string>
+    <string name="home_poop">Suciedad: %1$d</string>
+    <string name="home_gone_died">Tu criatura ha fallecido.</string>
+    <string name="home_gone_ran_away">Tu criatura se fue a buscar nuevos amigos.</string>
+    <string name="home_new_egg">Empezar con un huevo nuevo</string>
+    <string name="home_egg_hint">El huevo se está calentando. Vuelve pronto.</string>
+    <string name="home_today">Hoy</string>
+    <string name="home_visitor">De visita: %1$s</string>
+</resources>

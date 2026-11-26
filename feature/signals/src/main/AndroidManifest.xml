@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Requested at runtime only when the user turns the step counter on. -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false" />
+
+    <!-- Lets other apps on the phone send events to the pet, but only if the user opts in. -->
+    <permission
+        android:name="${applicationId}.permission.SEND_EVENTS"
+        android:protectionLevel="normal" />
+
+    <application>
+        <receiver
+            android:name="app.critters.signals.BridgeReceiver"
+            android:exported="true"
+            android:permission="${applicationId}.permission.SEND_EVENTS">
+            <intent-filter>
+                <action android:name="${applicationId}.action.EVENT" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

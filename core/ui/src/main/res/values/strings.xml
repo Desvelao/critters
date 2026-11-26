@@ -1,0 +1,22 @@
+<resources>
+    <string name="species_mochi">Mochi</string>
+    <string name="species_puffi">Puffi</string>
+    <string name="species_bunbun">Bunbun</string>
+    <string name="species_kero">Kero</string>
+    <string name="species_kumo">Kumo</string>
+    <string name="species_pip">Pip</string>
+    <string name="species_drako">Drako</string>
+    <string name="species_nyu">Nyu</string>
+    <string name="stage_egg">Egg</string>
+    <string name="stage_baby">Baby</string>
+    <string name="stage_child">Child</string>
+    <string name="stage_adult">Adult</string>
+    <string name="egg_description">An egg that has not hatched yet</string>
+    <string name="creature_description">%1$s, %2$s</string>
+    <string name="expression_happy">happy</string>
+    <string name="expression_sleepy">sleepy</string>
+    <string name="expression_sad">sad</string>
+    <string name="expression_eating">eating</string>
+    <string name="expression_sick">sick</string>
+    <string name="meter_description">%1$s %2$d%%</string>
+</resources>

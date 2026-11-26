@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Tapping a paired routine tag opens the app and counts the routine. -->
+        <activity android:name="app.critters.MainActivity">
+            <intent-filter>
+                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="petroutine" android:host="r" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

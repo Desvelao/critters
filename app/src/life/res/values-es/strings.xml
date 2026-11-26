@@ -1,0 +1,19 @@
+<resources>
+    <string name="tab_journal">Diario</string>
+    <string name="tab_routines">Rutinas</string>
+    <string name="action_drink">Beber</string>
+    <string name="action_focus">Foco</string>
+    <string name="action_mood">Ánimo</string>
+    <string name="action_breathe">Respirar</string>
+    <string name="today_water">Agua</string>
+    <string name="today_focus">Foco</string>
+    <string name="today_mood">Registros</string>
+    <string name="today_focus_value">%1$d min</string>
+    <string name="steps_title">Contador de pasos</string>
+    <string name="steps_hint">Cuenta tus pasos para que tu criatura salga a pasear contigo. Los pasos se leen del sensor del móvil al abrir la app y nunca salen del dispositivo.</string>
+    <string name="bridge_title">Permitir eventos de otras apps</string>
+    <string name="bridge_hint">Permite que otras apps de este móvil (un registro de hábitos, por ejemplo) cuenten a tu criatura sobre agua, foco, ánimo, respiración, pasos o rutinas. Acción de difusión: %1$s</string>
+    <string name="onboarding_how_1">💧 Tu criatura refleja tus hábitos reales: bebe agua, concéntrate, respira y anota tu ánimo.</string>
+    <string name="onboarding_how_2">🌙 Relájate con el ritual de la hora de dormir y escribe un pequeño diario.</string>
+    <string name="onboarding_how_3">🤍 Nunca muere ni se enfada. Solo crece contigo. Todo se queda en tu teléfono.</string>
+</resources>
