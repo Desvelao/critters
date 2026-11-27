@@ -27,7 +27,7 @@ codebase: **Classic** (buttons, mini-games, strict care) and **Life** (a pet tha
 ```bash
 make image      # once, and after Dockerfile changes
 make check      # the standard check: unit tests (both editions) and lint
-make debug      # both debug APKs (debug-classic / debug-life for one), copied to dist/<app>-<edition>-<yyyymmdd-hhmm>.apk
+make dev        # debug APKs of both editions (dev-classic / dev-life for one) in dist/<app>-<edition>-<version>-<yyyymmddhhmm>.apk (versionName `<version>-YYYYMMDDHHmm`, versionCode `yyMMddHH`)
 make install    # both editions, side by side (install-classic / install-life)
 make release    # signed APKs and AABs for both editions; needs signing (README)
 ```
