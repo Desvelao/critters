@@ -108,7 +108,7 @@ jobs:
             cp "app/build/outputs/mapping/${flavor}Release/mapping.txt" "dist/${APP_SLUG}-${flavor}-${FILE_NAME}-mapping.txt"
           done
           rm -f "$RUNNER_TEMP/release.jks"
-          # Checksums of every file above, published as an asset so downloads can be verified (README, Download).
+          # Checksums of every file above, published as an asset so downloads can be verified.
           (cd dist && sha256sum -- * > "$RUNNER_TEMP/SHA256SUMS")
           mv "$RUNNER_TEMP/SHA256SUMS" dist/SHA256SUMS
           cat dist/SHA256SUMS

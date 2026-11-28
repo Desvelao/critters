@@ -48,10 +48,10 @@ core/data/        Room (schemas in core/data/schemas), DataStore settings, PetRe
 feature/home/     shared home screen, driven by a flavor-provided HomeConfig
 feature/dex/      Critter Dex
 feature/notify/   reminder scheduling (WorkManager) and notifications
-feature/minigames/  Classic only: Snack Catch
+feature/minigames/  Classic only: the coin-earning mini-games
 feature/signals/  Life only: focus sessions, bedtime ritual, breathing
 feature/journal/  Life only: mood check-in and journal
-feature/nfc/      Life only: placeholder until NFC routines
+feature/nfc/      Life only: routines (manage, history, manual Done) and NFC tag writing and handling
 app/              application (namespace app.critters), flavors `classic` and `life`
   src/main/       App, MainActivity, navigation, settings
   src/classic/    FlavorModule (ClassicRules, HomeConfig), flavorDestinations, FlavorSettings
